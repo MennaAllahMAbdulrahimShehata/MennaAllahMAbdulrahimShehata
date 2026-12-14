@@ -114,6 +114,8 @@ A Machine Learning project focused on predicting whether customers will subscrib
 - Feature Engineering
 - Machine Learning Classification Models
 
+🔗 [View Project](https://github.com/MennaAllahMAbdulrahimShehata/bank-marketing-prediction)
+
 ### 📊 Amazon Sales Analysis
 
 A data analytics project focused on exploring sales data, identifying trends, and extracting useful business insights.
@@ -134,6 +136,8 @@ A Computer Vision project focused on classifying images into their corresponding
 - Computer Vision
 - Python
 - Model Training & Evaluation
+
+🔗 [View Project](https://github.com/MennaAllahMAbdulrahimShehata/fashion-image-classification)
 
 ### 🌐 Personal Portfolio Website
 
